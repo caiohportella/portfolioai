@@ -9,33 +9,37 @@ export default function WorldMapDemo() {
           dots={[
             {
               start: {
-                lat: 64.2008,
-                lng: -149.4937,
-              }, // Alaska (Fairbanks)
+                lat: -23.5505,
+                lng: -46.6333,
+              }, // São Paulo, BR
               end: {
                 lat: 34.0522,
                 lng: -118.2437,
-              }, // Los Angeles
+              }, // Los Angeles, USA
             },
             {
-              start: { lat: 64.2008, lng: -149.4937 }, // Alaska (Fairbanks)
-              end: { lat: -15.7975, lng: -47.8919 }, // Brazil (Brasília)
+              start: { lat: 34.0522, lng: -118.2437 }, // Los Angeles, USA
+              end: { lat: 25.7617, lng: -80.1918 }, // Miami, USA
             },
             {
-              start: { lat: -15.7975, lng: -47.8919 }, // Brazil (Brasília)
-              end: { lat: 38.7223, lng: -9.1393 }, // Lisbon
+              start: { lat: 25.7617, lng: -80.1918 }, // Miami, USA
+              end: { lat: 51.5074, lng: -0.1278 }, // London, UK
             },
             {
-              start: { lat: 51.5074, lng: -0.1278 }, // London
-              end: { lat: 28.6139, lng: 77.209 }, // New Delhi
+              start: { lat: 51.5074, lng: -0.1278 }, // London, UK
+              end: { lat: 59.9139, lng: 10.7522 }, // Oslo, Norway
             },
             {
-              start: { lat: 28.6139, lng: 77.209 }, // New Delhi
-              end: { lat: 43.1332, lng: 131.9113 }, // Vladivostok
+              start: { lat: 59.9139, lng: 10.7522 }, // Oslo, Norway
+              end: { lat: -22.5609, lng: 17.0658 }, // Windhoek, Namibia
             },
             {
-              start: { lat: 28.6139, lng: 77.209 }, // New Delhi
-              end: { lat: -1.2921, lng: 36.8219 }, // Nairobi
+              start: { lat: -22.5609, lng: 17.0658 }, // Windhoek, Namibia
+              end: { lat: 28.6139, lng: 77.2090 }, // Delhi, India
+            },
+            {
+              start: { lat: 28.6139, lng: 77.2090 }, // Delhi, India
+              end: { lat: 35.6762, lng: 139.6503 }, // Tokyo, Japan
             },
           ]}
         />
